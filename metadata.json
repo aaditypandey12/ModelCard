@@ -1,0 +1,6 @@
+{
+  "name": "ModelCard Eval — Imbalanced Classification Dashboard",
+  "description": "Interactive machine learning model card evaluation dashboard comparing class-imbalance classifiers on the UCI Bank Marketing dataset with confusion matrices, ROC curves, PR curves, and business trade-off analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
